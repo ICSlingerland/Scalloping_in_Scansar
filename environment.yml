@@ -1,0 +1,14 @@
+name: scalloping_scansar
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.8
+  - numpy
+  - xarray
+  - matplotlib
+  - pandas
+  - pip
+  - pip:
+    - jupyter
+    - notebook
