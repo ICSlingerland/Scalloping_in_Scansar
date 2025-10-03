@@ -1,0 +1,19 @@
+name: scalloping-analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyter
+  - jupyterlab
+  - notebook
+  - pandas
+  - scikit-image
+  - h5py
+  - netCDF4
+  - pip
+  - pip:
+    - ipykernel
