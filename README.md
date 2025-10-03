@@ -12,6 +12,24 @@ The included Jupyter notebooks cover:
 
 - **Azimuth antenna pattern estimation** for Sentinel-1
 
+### Environment Setup
+
+To set up a local environment with all required dependencies, use the provided `environment.yml` file:
+
+```bash
+# Create the environment
+conda env create -f environment.yml
+
+# Activate the environment
+conda activate scalloping_scansar
+```
+
+Alternatively, if you use mamba (faster):
+```bash
+mamba env create -f environment.yml
+mamba activate scalloping_scansar
+```
+
 ### Data Access
 
 Envisat ASAR data can be downloaded from:
