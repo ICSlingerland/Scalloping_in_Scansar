@@ -16,8 +16,15 @@ The included Jupyter notebooks cover:
 
 Envisat ASAR data can be downloaded from:
 [Download Envisat ASAR data](https://esar-ds.eo.esa.int/oads/access/collection/)
- 
+
+RCM Data 
 
 ### Context
 
 This work was carried out as part of an internship at ESA (European Space Agency), Earth Observation Department, focusing on scalloping effects in Sentinel-1 ScanSAR acquisitions.
+
+### Contribution
+
+Noise analysis on RCM and Antenna Pattern Estimation by Chiara Sforza (affliation or contact details)
+Envisat WSS, AP, signal analysis, debursting by Isabel Slingerland (Github: ICSlingerland, email: I.C.Slingerland-1@student.tudelft.nl)
+project Supervisor: Tobias Bollian 
