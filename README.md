@@ -25,8 +25,8 @@ This work was carried out as part of an internship at ESA (European Space Agency
 
 ### Contribution
 
-Noise analysis on RCM and Antenna Pattern Estimation by Chiara Sforza (affliation or contact details)
+Noise analysis on RCM and Antenna Pattern Estimation by Chiara Sforza 
 
-Envisat WSS, AP, signal analysis, debursting by Isabel Slingerland (Github: ICSlingerland, email: I.C.Slingerland-1@student.tudelft.nl)
+Envisat WSS, AP, signal analysis, debursting by Isabel Slingerland (Github: ICSlingerland, email: I.C.Slingerland@tudelft.nl)
 
 project Supervisor: Tobias Bollian 
